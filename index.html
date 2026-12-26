@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ГЭЦ (DİM) Информатика 11 — Программное обеспечение и ОС Windows</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Mobile Sidebar Overlay -->
+    <div id="sidebar-overlay" class="sidebar-overlay" aria-hidden="true"></div>
+
+    <!-- Sticky Left Sidebar -->
+    <aside id="sidebar" class="sidebar" aria-label="Основная навигация">
+      <div class="sidebar-header">
+        <div class="brand">
+          <div class="brand-icon" id="brand-icon"></div>
+          <div class="brand-text">
+            <span class="brand-title">Информатика 11</span>
+            <span class="brand-sub">Платформа ГЭЦ (DİM)</span>
+          </div>
+        </div>
+        <button id="sidebar-close" class="icon-btn mobile-only" aria-label="Закрыть меню">✕</button>
+      </div>
+
+      <nav class="sidebar-nav" id="sidebar-nav">
+        <!-- Populated dynamically by app.js -->
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="sidebar-stat-card">
+          <div class="stat-row">
+            <span>Общий прогресс</span>
+            <strong id="sidebar-progress-pct">0%</strong>
+          </div>
+          <div class="progress-track">
+            <div id="sidebar-progress-fill" class="progress-fill" style="width: 0%"></div>
+          </div>
+          <div class="stat-sub" id="sidebar-exam-best">Тест ещё не пройден</div>
+        </div>
+        <button id="reset-progress-btn" class="btn-ghost-sm" type="button">
+          Сбросить прогресс
+        </button>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="main-wrapper">
+      <!-- Top Header -->
+      <header class="top-header">
+        <div class="header-left">
+          <button id="mobile-menu-btn" class="icon-btn mobile-only" aria-label="Открыть меню">
+            ☰
+          </button>
+          <div class="header-title-group">
+            <span class="header-kicker">11-й класс • Программа ГЭЦ (DİM)</span>
+            <h1 id="header-page-title" class="header-title">Главная страница</h1>
+          </div>
+        </div>
+
+        <div class="header-center">
+          <div class="top-progress-widget">
+            <div class="top-progress-meta">
+              <span>Готовность по темам</span>
+              <span id="top-progress-count">0/6</span>
+            </div>
+            <div class="progress-track">
+              <div id="top-progress-fill" class="progress-fill" style="width: 0%"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="header-right">
+          <button id="theme-toggle" class="icon-btn theme-btn" type="button" aria-label="Переключить тему">
+            <span id="theme-icon"></span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Dynamic Content Mount -->
+      <main id="app-content" class="app-content">
+        <!-- Rendered by active module component -->
+      </main>
+    </div>
+  </div>
+
+  <!-- Scripts loaded in order for zero-dependency file:// and http:// compatibility -->
+  <script defer src="js/icons.js"></script>
+  <script defer src="js/data.js"></script>
+  <script defer src="js/components/dashboard.js"></script>
+  <script defer src="js/components/theory.js"></script>
+  <script defer src="js/components/windows_concepts.js"></script>
+  <script defer src="js/components/window_simulator.js"></script>
+  <script defer src="js/components/shortcuts_trainer.js"></script>
+  <script defer src="js/components/interactive_lab.js"></script>
+  <script defer src="js/components/exam_simulator.js"></script>
+  <script defer src="js/app.js"></script>
+</body>
+</html>
